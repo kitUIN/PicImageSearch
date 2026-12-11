@@ -19,7 +19,7 @@ jobs:
       pull-requests: write
     runs-on: ubuntu-latest
     steps:
-      - uses: tisfeng/issues-translate-action@92f09e4db5411aea294862418b746c52ccb3a653 # v2.9.2
+      - uses: tisfeng/issues-translate-action@798b346a9b1527727ec590549784ac0894127bfd # v2.10.1
         continue-on-error: true
         with:
           BOT_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
